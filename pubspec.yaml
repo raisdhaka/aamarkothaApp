@@ -1,0 +1,23 @@
+name: aamarkatha_app
+description: Aamarkatha android Application.
+version: 0.2.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.9.2
+
+# Add regular dependencies here.
+dependencies:
+  args: ^2.7.0
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.4.2
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+# Add this section:
+flutter:
+  uses-material-design: true
